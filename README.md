@@ -23,6 +23,7 @@ To Implement ELLIPTIC CURVE CRYPTOGRAPHY(ECC)
 5. Security: ECC’s security relies on the Elliptic Curve Discrete Logarithm Problem (ECDLP), making it highly secure with shorter key lengths compared to traditional methods like RSA.
 
 ## Program:
+```
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -193,7 +194,7 @@ int main()
 
     return 0;
 }
-
+```
 
 ## Output:
 <img width="384" height="211" alt="image" src="https://github.com/user-attachments/assets/abd36fe8-4410-45cb-bf84-0a6f12cc9063" />
